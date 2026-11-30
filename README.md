@@ -133,8 +133,8 @@
 <a href="https://github.com/YtbPanda1211/voice-activated-audio-recorder/">
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=voice-activated-audio-recorder&theme=highcontrast"/>
 </a>
-<a href="https://github.com/YtbPanda1211/RiceField-Spirituality/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=RiceField-Spirituality&theme=dark"/>
+<a href="https://github.com/YtbPanda1211/Rice-Field-Learning/">
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=Rice-Field-Learning&theme=dark"/>
 </a>
 <a href="https://github.com/YtbPanda1211/Rice-Field-Visual-Led/">
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=Rice-Field-Visual-Led&theme=radical"/>
