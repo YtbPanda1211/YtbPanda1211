@@ -137,10 +137,10 @@
   <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=Rice-Field-Learning&theme=dark"/>
 </a>
 <a href="https://github.com/YtbPanda1211/Insta360-x4-air/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=Rice-Field-Game&theme=radical"/>
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=Insta360-x4-air&theme=radical"/>
 </a> 
 <a href="https://github.com/YtbPanda1211/Rice-Field-Academy/">
-  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=Chat-AI&theme=merko"/>
+  <img align="center" src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=YtbPanda1211&repo=Rice-Field-Academy&theme=merko"/>
 </a>
 
 ### ✍️ Random Dev Quote
